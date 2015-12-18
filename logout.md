@@ -1,4 +1,4 @@
-## api/logout/
+## apis/logout/
 
 
 ###  功能说明
