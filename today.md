@@ -1,4 +1,4 @@
-## api/today/
+## apis/today/
 
 
 ###  功能说明
